@@ -1,6 +1,6 @@
 [[External Systems]]
 
-[Send/Share](Send-Share)
+[[Send-and-Share]]
 
 [[CORS JavaScript API]]
 
