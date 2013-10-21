@@ -1,4 +1,3 @@
-# E-Shelf Environments
 ## [Development Environment](https://dev.eshelf.library.nyu.edu)
 The development environment is for development work and development testing.
 
