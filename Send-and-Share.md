@@ -1,4 +1,3 @@
-# Send/Share
 E-Shelf supports a number of send/share features described below.
 
 ## RefWorks
