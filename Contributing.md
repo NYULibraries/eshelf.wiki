@@ -1,4 +1,3 @@
-# Contributing to e-Shelf
 So you want to contribute code to e-Shelf? Awesome!
 We encourage the following for getting enhancements/fixed incorporated into e-Shelf.
 
