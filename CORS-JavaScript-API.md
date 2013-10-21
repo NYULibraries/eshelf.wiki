@@ -1,4 +1,3 @@
-# CORS JavaScript API
 The e-Shelf application has a CORS JavaScript API intended to allow external systems 
 to save records to the current user's e-Shelf.
 
