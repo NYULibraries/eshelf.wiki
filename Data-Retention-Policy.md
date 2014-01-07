@@ -1,0 +1,1 @@
+Users and their associated records are purged at the beginning of each semester if they've been inactive for over a year.
