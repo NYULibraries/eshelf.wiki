@@ -1,7 +1,3 @@
 # External Systems
 
-E-Shelf currently supports several external systems.
-
-## Primo
-
-## Xerxes
+E-Shelf currently only supports Primo as an external system.

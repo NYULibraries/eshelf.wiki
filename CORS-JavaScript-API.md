@@ -1,9 +1,18 @@
-The e-Shelf application has a CORS JavaScript API intended to allow external systems 
+The e-Shelf application has a CORS JavaScript API intended to allow external systems
 to save records to the current user's e-Shelf.
+
+# AngularJS API
+
+If you want to connect ExLibris Primo new UI (in AngularJS) you can use the following package:
+
+https://github.com/NYULibraries/primo-explore-nyu-eshelf
+
+# Traditional CORS API
 
 ## Usage
 Put this code at the bottom on of your page
 
+```
     <script type="text/javascript">
       var _eshelf = _eshelf || [];
       (function() {
@@ -24,9 +33,10 @@ Put this code at the bottom on of your page
         s.parentNode.insertBefore(t, s);
       })();
     </script>
+```
 
 ### Data Attributes
-The JavaScript Records API is configured via data attributes. 
+The JavaScript Records API is configured via data attributes.
 Data attributes are namespaced by with eshelf, e.g `"data-eshelf-external-system"="primo"`
 
 #### Script Tag
@@ -51,14 +61,17 @@ The input tag must be a checkbox (for now).
 
 Example:
 
+```
     <span>
       <input id="uniqueId" type="checkbox" data-eshelf-external-id="nyu_aleph002362325">
       <label for="uniqueId">Add to e-Shelf</label>
     </span>
+```
 
 ## Record Function and Class
 If you want to define your own record function, your will need to create new `Record` objects with
 
+```
     function customRecord(externalSystem, target) {
       // Gather your custom attributes
       my = {
@@ -87,6 +100,7 @@ If you want to define your own record function, your will need to create new `Re
       // Return the record
       return record;
     }
+```
 
 ## Success and Error Functions
 You can create your own success and error functions with the signature `(data, status, targets)`

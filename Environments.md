@@ -7,8 +7,8 @@ Additional dependencies are in the [Gemfile](/NYULibraries/eshelf/blob/developme
 ## [QA](https://qa.eshelf.library.nyu.edu)
 The QA environment is for QA testing and generally mirrors production.
 
-Points to the [master branch of e-Shelf](/NYULibraries/eshelf/blob/master).
-Additional dependencies are in the [Gemfile](/NYULibraries/eshelf/blob/master/Gemfile).
+Points to the [qa branch of e-Shelf](/NYULibraries/eshelf/blob/qa).
+Additional dependencies are in the [Gemfile](/NYULibraries/eshelf/blob/qa/Gemfile).
 
 ## [Production](https://eshelf.library.nyu.edu)
 Production environment :)
