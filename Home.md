@@ -9,7 +9,7 @@ E-Shelf supports [Primo](wiki/External-Systems) currently
 but is setup to [support more](wiki/Roadmap#external-systems).
 
 ## Features
-It supports a number of [Send/Share options](wiki/Send and Share) and offers a
+It supports a number of [Send/Share options](wiki/Send-and-Share) and offers a
 [CORS JavaScript API](wiki/CORS-JavaScript-API) for easy integration into external systems.
 
 ## Are you actively developing e-Shelf?
