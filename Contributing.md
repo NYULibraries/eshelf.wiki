@@ -29,7 +29,7 @@ The main components are detailed below.
 ### UI
 This being a rails application, UI components are in [`app/views`](/NYULibraries/eshelf/blob/master/app/views)
 and [`app/assets`](/NYULibraries/eshelf/blob/master/app/assets).  At the NYU Division of Libraries we have a
-[shared set of layouts and assets](/NYULibraries/nyulibraries_assets) that we leverage across applications so
+shared set of [layouts](/NYULibraries/nyulibraries_templates) and [assets](/NYULibraries/nyulibraries_stylesheets) that we leverage across applications so
 you may want to start there.
 
 Keep in mind we use [Twitter's Bootstrap](http://twitter.github.io/bootstrap/) front-end framework to, well, bootstrap
